@@ -1,9 +1,7 @@
-## 제목
+## Markdown 연습용
 제목
 
 *리스트 1
-*리스트 2
-
 ```````
 public class Car {
 	private int Speed;
